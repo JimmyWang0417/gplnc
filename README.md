@@ -7,6 +7,14 @@
 
 [GPLNC-1.0](LICENSE) is an independent, source-available software license inspired by [MITNC](https://github.com/the-shop/mitnc). It adds a reciprocal source-sharing requirement and explicitly covers submissions by ordinary users. It is incompatible with the GNU GPL and falls outside the [Open Source Definition](https://opensource.org/osd) because it excludes specific parties.
 
+## Why This Exists
+
+On December 18, 2026, [Anthropic announced](https://www.anthropic.com/news/expanding-safeguards-ai-research) that its next Opus model would block requests for help with LLM pretraining research. Anthropic also said it was slowing improvements in LLM research capabilities in public releases while leaving its internal research models outside those limits.
+
+[MITNC](https://github.com/the-shop/mitnc#why-this-exists) raised a question we share. If a lab sets limits on how the public can use its models for research, why should developers give that lab permission to use their work?
+
+GPLNC brings that question to projects built on copyleft. If someone sells a modified version of your program, their customers should get the source they need to study, change and rebuild it. The same terms should follow the code downstream, including the restriction on sending it to Claude, even through an editor that uploads context automatically.
+
 ## What can I do?
 
 | Scenario | Under GPLNC-1.0 |
